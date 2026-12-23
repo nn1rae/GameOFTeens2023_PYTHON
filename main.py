@@ -136,8 +136,8 @@ def info(messege):
     time.sleep(0.8)
     bot.send_photo(
         messege.from_user.id,
-        photo=open("img/nigggar.jpg", "rb"),
-        caption="*niggar*\nТалісман\n\n\"Не порівнюйте себе з іншими. Якщо ви робите це, ви ображаєте себе.\"",
+        photo=open("img/talisman.jpg", "rb"),
+        caption="*Талісман*\n\n\"Не порівнюйте себе з іншими. Якщо ви робите це, ви ображаєте себе.\"",
         parse_mode="Markdown",
     )
 
